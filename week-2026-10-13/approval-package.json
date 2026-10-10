@@ -1,0 +1,35 @@
+{
+  "week": "week-2026-10-13",
+  "approval_dates": {
+    "tuesday": "2026-10-13",
+    "thursday": "2026-10-15",
+    "weekend": "2026-10-17/18"
+  },
+  "tuesday_carousel": {
+    "topic": "The Ownership Gap",
+    "linkedin_caption": "The sentence \"someone will get back to you\" is where many customer experiences start to collapse.\n\nNot because the intention is bad.\n\nBecause the ownership is unclear.\n\nCustomers can tolerate a delay when they know who owns the next step, what will happen, and when it will happen.\n\nWhat they cannot tolerate is uncertainty disguised as politeness.\n\nIn service research, customer effort matters because effort is the friction customers remember. A polite transfer, a vague promise, or a repeated explanation may look acceptable in an internal workflow. To the customer, it feels like the brand has no one in charge.\n\nThat is why my team looks for ownership in mystery shopping:\n\nWho acknowledged the issue?\nWho explained the next step?\nWho committed to a timeframe?\nWho followed through without making the customer chase?\n\nOwnership is not a personality trait. It is an operating standard.\n\nWhen one person clearly owns the next step, the customer relaxes. When nobody owns it, even good intentions feel weak.\n\n#CustomerExperience #GWRConsulting #MysteryShopping #CXStrategy #CXGovernance #ServiceRecovery #CustomerEffort\n\nWhere in your customer journey does ownership become vague?",
+    "instagram_caption": "A vague promise is not ownership.\n\n\"Someone will get back to you\" may sound polite, but customers hear uncertainty.\n\nReal ownership means:\nWho owns the next step?\nWhat will happen?\nWhen will it happen?\nWill the customer need to chase?\n\n#CustomerExperience #GWRConsulting #MysteryShopping #CXStrategy #CXGovernance #CustomerEffort\n\nWhere does ownership become vague in your journey?",
+    "images": [
+      "https://raw.githubusercontent.com/captainredbaron/social_media/main/week-2026-10-13/slide_01.jpg",
+      "https://raw.githubusercontent.com/captainredbaron/social_media/main/week-2026-10-13/slide_02.jpg",
+      "https://raw.githubusercontent.com/captainredbaron/social_media/main/week-2026-10-13/slide_03.jpg",
+      "https://raw.githubusercontent.com/captainredbaron/social_media/main/week-2026-10-13/slide_04.jpg",
+      "https://raw.githubusercontent.com/captainredbaron/social_media/main/week-2026-10-13/slide_05.jpg",
+      "https://raw.githubusercontent.com/captainredbaron/social_media/main/week-2026-10-13/slide_06.jpg"
+    ]
+  },
+  "thursday_post": {
+    "topic": "Field File: Handoff Without an Owner",
+    "caption": "Field File: the most expensive phrase in service may be \"someone will call you back.\"\n\nIn one anonymized review, the frontline employee was polite, calm, and willing to help.\n\nThe problem was not attitude.\n\nThe problem was ownership.\n\nThe customer was told that another department would follow up. No name. No timeframe. No clear next step. No confirmation that the issue had an owner.\n\nInternally, this may look like escalation.\n\nExternally, it feels like abandonment.\n\nThat is the gap many dashboards miss. They record the handoff, but they do not measure whether the customer felt carried through the handoff.\n\nFor us, the diagnostic is simple:\n\nDid the employee name the next step?\nDid they set a timeframe?\nDid they reduce the customer's effort?\nDid they make the customer feel that one person was accountable?\n\nService does not fail only when staff are rude.\n\nIt fails when responsibility becomes invisible.\n\n#CustomerExperience #GWRConsulting #FieldFiles #MysteryShopping #CXGovernance #CustomerEffort #ServiceRecovery\n\nWhich handoff in your operation creates the most customer effort?",
+    "image": "https://raw.githubusercontent.com/captainredbaron/social_media/main/week-2026-10-13/thursday-field-file-ownership-gap.jpg"
+  },
+  "weekend_reel": {
+    "topic": "The Ownership Gap",
+    "caption": "Customers do not relax because you promised to help.\n\nThey relax when they know who owns the next step.\n\n\"Someone will get back to you\" is not ownership.\n\nOwnership means a name, a next step, a timeframe, and follow-through.\n\n#CustomerExperience #GWRConsulting #MysteryShopping #CXStrategy #CXGovernance #CustomerEffort\n\nWhere does ownership disappear in your customer journey?",
+    "video": "https://raw.githubusercontent.com/captainredbaron/social_media/main/week-2026-10-13/weekend-ep07-ownership-gap-reel.mp4",
+    "thumbnail": "https://raw.githubusercontent.com/captainredbaron/social_media/main/week-2026-10-13/weekend-ep07-ownership-gap-thumb.jpg"
+  },
+  "previews": {
+    "contact_sheet": "https://raw.githubusercontent.com/captainredbaron/social_media/main/week-2026-10-13/contact-sheet.jpg"
+  }
+}
