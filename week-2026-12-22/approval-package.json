@@ -1,0 +1,37 @@
+{
+  "week": "week-2026-12-22",
+  "status": "DRAFT \u2014 awaiting Nabil approval; not published or scheduled",
+  "production_note": "28-second 1080\u00d71920 reel; Sarah voiceover, 0.4-second crossfades, music at 10%. Illustrative scenario, not a client finding. No invented statistics.",
+  "approval_dates": {
+    "tuesday": "2026-12-22",
+    "thursday": "2026-12-24",
+    "weekend": "2026-12-26"
+  },
+  "tuesday_carousel": {
+    "topic": "Behind Every Promise",
+    "linkedin_caption": "I would not start a service review with \u201cWho needs more training?\u201d\n\nI would start with \u201cWhat has to happen behind the promise?\u201d\n\nA customer hears: \u201cYour room will be ready shortly.\u201d Behind that sentence sit a room-status update, a cleaning check, a release decision and a message back to reception. If one dependency is invisible, confidence at the desk is not enough.\n\nService blueprinting makes those dependencies visible. G. Lynn Shostack set out this approach in \u201cDesigning Services That Deliver\u201d (Harvard Business Review, 1984): map the service, distinguish customer-visible activity from supporting work, and identify potential failure points.\n\nMy recommendation is to apply that discipline to one promise before drawing the entire operation.\n\nWrite down what the customer was told. Trace the supporting steps. Name the owner of each dependency. Define what evidence confirms completion\u2014and what happens when a step is late.\n\nThen test the promise from the customer's side. A mystery shop can reveal whether the update arrived and whether it was useful. Internal operational records are needed to establish why a dependency failed.\n\nI want both views before prescribing a fix. Otherwise, we risk coaching the person who delivered the message while leaving the broken process untouched.\n\n#CustomerExperience #GWRConsulting #ServiceDesign #CXStrategy #ServiceBlueprinting\n\nWhich customer promise would you trace backstage first?",
+    "instagram_caption": "I would not start a service review with \u201cWho needs more training?\u201d\n\nI would start with \u201cWhat has to happen behind the promise?\u201d\n\nA customer hears: \u201cYour room will be ready shortly.\u201d Behind that sentence sit a room-status update, a cleaning check, a release decision and a message back to reception. If one dependency is invisible, confidence at the desk is not enough.\n\nService blueprinting makes those dependencies visible. G. Lynn Shostack set out this approach in \u201cDesigning Services That Deliver\u201d (Harvard Business Review, 1984): map the service, distinguish customer-visible activity from supporting work, and identify potential failure points.\n\nMy recommendation is to apply that discipline to one promise before drawing the entire operation.\n\nWrite down what the customer was told. Trace the supporting steps. Name the owner of each dependency. Define what evidence confirms completion\u2014and what happens when a step is late.\n\nThen test the promise from the customer's side. A mystery shop can reveal whether the update arrived and whether it was useful. Internal operational records are needed to establish why a dependency failed.\n\nI want both views before prescribing a fix. Otherwise, we risk coaching the person who delivered the message while leaving the broken process untouched.\n\n#CustomerExperience #GWRConsulting #ServiceDesign #CXStrategy #ServiceBlueprinting\n\nWhich customer promise would you trace backstage first?",
+    "images": [
+      "https://raw.githubusercontent.com/captainredbaron/social_media/main/week-2026-12-22/slide_01.jpg",
+      "https://raw.githubusercontent.com/captainredbaron/social_media/main/week-2026-12-22/slide_02.jpg",
+      "https://raw.githubusercontent.com/captainredbaron/social_media/main/week-2026-12-22/slide_03.jpg",
+      "https://raw.githubusercontent.com/captainredbaron/social_media/main/week-2026-12-22/slide_04.jpg",
+      "https://raw.githubusercontent.com/captainredbaron/social_media/main/week-2026-12-22/slide_05.jpg",
+      "https://raw.githubusercontent.com/captainredbaron/social_media/main/week-2026-12-22/slide_06.jpg"
+    ]
+  },
+  "thursday_post": {
+    "topic": "Service Scenario: Give Shortly an Owner",
+    "caption": "I would flag this promise before I scored the smile.\n\nIllustrative Field File\u2014not a client visit or a GWR benchmark:\n\nA guest asks when the room will be ready. Reception says \u201cshortly.\u201d The room is still awaiting an internal check. Nobody has agreed who will update the guest if that check takes longer.\n\nThe diagnostic is not simply \u201cbe more empathetic.\u201d It is to examine the promise, its supporting dependency and the update rule.\n\nMy recommendation:\n\u2022 Confirm the status before making a commitment.\n\u2022 Give a realistic next update, not unsupported reassurance.\n\u2022 Name the person responsible for that update.\n\u2022 Check that it actually reaches the guest.\n\nWe can observe the promise and the follow-through. We should not invent the backstage cause without operational evidence.\n\n#CustomerExperience #GWRConsulting #ServiceDesign #MysteryShopping #CXGovernance\n\nWhere does your operation rely on \u201cshortly\u201d instead of a clear next update?",
+    "image": "https://raw.githubusercontent.com/captainredbaron/social_media/main/week-2026-12-22/thursday-service-scenario-service-blueprint.jpg"
+  },
+  "weekend_reel": {
+    "topic": "Behind Every Promise",
+    "caption": "I want to see the process behind the promise\u2014not just the smile delivering it.\n\nMap it. Assign ownership. Verify the update.\n\n#CustomerExperience #GWRConsulting #ServiceDesign #CXStrategy #ServiceBlueprinting\n\nWhich promise would you test first?",
+    "video": "https://raw.githubusercontent.com/captainredbaron/social_media/main/week-2026-12-22/weekend-service-blueprint-reel.mp4",
+    "thumbnail": "https://raw.githubusercontent.com/captainredbaron/social_media/main/week-2026-12-22/weekend-service-blueprint-thumb.jpg"
+  },
+  "previews": {
+    "contact_sheet": "https://raw.githubusercontent.com/captainredbaron/social_media/main/week-2026-12-22/contact-sheet.jpg"
+  }
+}

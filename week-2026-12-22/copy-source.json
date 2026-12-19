@@ -1,0 +1,49 @@
+{
+  "tuesdayLinkedInCaption": "I would not start a service review with \u201cWho needs more training?\u201d\n\nI would start with \u201cWhat has to happen behind the promise?\u201d\n\nA customer hears: \u201cYour room will be ready shortly.\u201d Behind that sentence sit a room-status update, a cleaning check, a release decision and a message back to reception. If one dependency is invisible, confidence at the desk is not enough.\n\nService blueprinting makes those dependencies visible. G. Lynn Shostack set out this approach in \u201cDesigning Services That Deliver\u201d (Harvard Business Review, 1984): map the service, distinguish customer-visible activity from supporting work, and identify potential failure points.\n\nMy recommendation is to apply that discipline to one promise before drawing the entire operation.\n\nWrite down what the customer was told. Trace the supporting steps. Name the owner of each dependency. Define what evidence confirms completion\u2014and what happens when a step is late.\n\nThen test the promise from the customer's side. A mystery shop can reveal whether the update arrived and whether it was useful. Internal operational records are needed to establish why a dependency failed.\n\nI want both views before prescribing a fix. Otherwise, we risk coaching the person who delivered the message while leaving the broken process untouched.\n\n#CustomerExperience #GWRConsulting #ServiceDesign #CXStrategy #ServiceBlueprinting\n\nWhich customer promise would you trace backstage first?",
+  "tuesdayInstagramCaption": "I would not start a service review with \u201cWho needs more training?\u201d\n\nI would start with \u201cWhat has to happen behind the promise?\u201d\n\nA customer hears: \u201cYour room will be ready shortly.\u201d Behind that sentence sit a room-status update, a cleaning check, a release decision and a message back to reception. If one dependency is invisible, confidence at the desk is not enough.\n\nService blueprinting makes those dependencies visible. G. Lynn Shostack set out this approach in \u201cDesigning Services That Deliver\u201d (Harvard Business Review, 1984): map the service, distinguish customer-visible activity from supporting work, and identify potential failure points.\n\nMy recommendation is to apply that discipline to one promise before drawing the entire operation.\n\nWrite down what the customer was told. Trace the supporting steps. Name the owner of each dependency. Define what evidence confirms completion\u2014and what happens when a step is late.\n\nThen test the promise from the customer's side. A mystery shop can reveal whether the update arrived and whether it was useful. Internal operational records are needed to establish why a dependency failed.\n\nI want both views before prescribing a fix. Otherwise, we risk coaching the person who delivered the message while leaving the broken process untouched.\n\n#CustomerExperience #GWRConsulting #ServiceDesign #CXStrategy #ServiceBlueprinting\n\nWhich customer promise would you trace backstage first?",
+  "thursdayCaption": "I would flag this promise before I scored the smile.\n\nIllustrative Field File\u2014not a client visit or a GWR benchmark:\n\nA guest asks when the room will be ready. Reception says \u201cshortly.\u201d The room is still awaiting an internal check. Nobody has agreed who will update the guest if that check takes longer.\n\nThe diagnostic is not simply \u201cbe more empathetic.\u201d It is to examine the promise, its supporting dependency and the update rule.\n\nMy recommendation:\n\u2022 Confirm the status before making a commitment.\n\u2022 Give a realistic next update, not unsupported reassurance.\n\u2022 Name the person responsible for that update.\n\u2022 Check that it actually reaches the guest.\n\nWe can observe the promise and the follow-through. We should not invent the backstage cause without operational evidence.\n\n#CustomerExperience #GWRConsulting #ServiceDesign #MysteryShopping #CXGovernance\n\nWhere does your operation rely on \u201cshortly\u201d instead of a clear next update?",
+  "reelCaption": "I want to see the process behind the promise\u2014not just the smile delivering it.\n\nMap it. Assign ownership. Verify the update.\n\n#CustomerExperience #GWRConsulting #ServiceDesign #CXStrategy #ServiceBlueprinting\n\nWhich promise would you test first?",
+  "slides": [
+    {
+      "cls": "noir",
+      "eyebrow": "THE CX SERIES \u00b7 SERVICE BLUEPRINTING",
+      "body": "<div class=\"headline small\">Behind every<br><em>promise.</em></div><div class=\"lede\">I want to see the process behind the service.</div>"
+    },
+    {
+      "cls": "vellum",
+      "eyebrow": "THE FRAMEWORK",
+      "body": "<div class=\"headline small\">Make the invisible<br><em>visible.</em></div><div class=\"lede\">Map customer-facing activity and the supporting work behind it.</div><div class=\"citation\">G. Lynn Shostack (1984)<br>Designing Services That Deliver \u00b7 HBR</div>"
+    },
+    {
+      "cls": "vellum",
+      "eyebrow": "THE RISK \u00b7 ILLUSTRATIVE SCENARIO",
+      "body": "<div class=\"headline small\">\u201cShortly\u201d is not<br><em>evidence.</em></div><div class=\"lede\">A room is promised.<br>A check is still pending.<br>No update has an owner.</div><div class=\"punchline\">The guest hears certainty. The process has none.</div>"
+    },
+    {
+      "cls": "noir",
+      "eyebrow": "MY RECOMMENDATION",
+      "body": "<div class=\"headline small\">Trace one<br><em>dependency.</em></div><div class=\"lede\">Name the supporting step.<br>Assign its owner.<br>Define completion evidence.<br>Agree the next update.</div>"
+    },
+    {
+      "cls": "vellum",
+      "eyebrow": "THE DIAGNOSTIC",
+      "body": "<div class=\"headline small\">Test both<br><em>sides.</em></div><div class=\"lede\">Observe the customer promise.<br>Verify the internal cause.</div><div class=\"punchline\">A mystery shop shows what happened\u2014not automatically why.</div>"
+    },
+    {
+      "cls": "vellum",
+      "eyebrow": "THE QUESTION",
+      "body": "<div class=\"headline small\">Which promise<br>needs <em>proof?</em></div><div class=\"lede\">I would start with the one your team repeats every day.</div><div class=\"punchline\">Next in the series: checking whether the fix holds.</div>"
+    }
+  ],
+  "thursdayBody": "<div class=\"headline small\">Give \u201cshortly\u201d<br>an <em>owner.</em></div><div class=\"lede\">Confirm the status.<br>Set the next update.<br>Name who delivers it.<br>Verify it happened.</div><div class=\"punchline\">Illustrative Field File\u2014not a client finding.</div>",
+  "reelTexts": [
+    "Behind every <em>promise.</em>",
+    "A room promised <em>shortly.</em>",
+    "One check still <em>pending.</em>",
+    "Who owns the <em>update?</em>",
+    "Map the hidden <em>dependency.</em>",
+    "Name the <em>owner.</em>",
+    "Verify the <em>follow-through.</em>",
+    "Which promise needs <em>proof?</em>"
+  ]
+}
